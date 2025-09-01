@@ -1,0 +1,24 @@
+{
+    "name": "xim",
+    "version": "0.0.1",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "description": "",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/wxn0brp/xim.git"
+    },
+    "homepage": "https://github.com/wxn0brp/xim",
+    "author": "wxn0brP",
+    "license": "MIT",
+    "type": "module",
+    "scripts": {
+        "build": "tsc --noEmit && bun run ./build.js"
+    },
+    "devDependencies": {
+        "typescript": "^5.8.3"
+    },
+    "dependencies": {
+        "esbuild": "^0.25.9"
+    }
+}
