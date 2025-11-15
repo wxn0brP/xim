@@ -3,6 +3,7 @@
     "watch": [
         "src"
     ],
+    "server": 16565,
     "restart_cmd": "clear",
     "events": {
         "rs": "clear"

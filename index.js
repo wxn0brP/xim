@@ -13,7 +13,7 @@
 
 (() => {
     const script = document.createElement("script");
-    script.src = "http://localhost:8080/index.js";
+    script.src = "http://localhost:16565/index.js";
     script.type = "module";
     document.head.appendChild(script);
 })();
